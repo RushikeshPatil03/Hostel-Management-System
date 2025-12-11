@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hostel Room Allotment System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #e3f2fd;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            align-items: center;
+        }
+        header {
+            background-color: #1565c0;
+            color: white;
+            width: 100%;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-weight: 700;
+        }
+        main {
+            flex: 1;
+            padding: 40px 20px;
+            max-width: 700px;
+            width: 100%;
+        }
+        .welcome-msg {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.2rem;
+            color: #0d47a1;
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        .menu a {
+            flex: 1 1 200px;
+            max-width: 220px;
+            background-color: #1976d2;
+            color: white;
+            padding: 20px 0;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgb(25 118 210 / 0.5);
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .menu a:hover {
+            background-color: #42a5f5;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 16px rgb(66 165 245 / 0.7);
+        }
+        .menu a span {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        footer {
+            width: 100%;
+            padding: 15px 0;
+            text-align: center;
+            background-color: #1565c0;
+            color: white;
+            font-size: 0.9rem;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🏨 Hostel Room Allotment System</h1>
+</header>
+
+<main>
+    <p class="welcome-msg">Welcome Admin! Please select an action below to manage the system.</p>
+
+    <div class="menu">
+        <a href="register_student.html" title="Register a new student">
+            <span>👩‍🎓</span> Register Student
+        </a>
+        <a href="add_room.html" title="Add new rooms">
+            <span>🛏️</span> Add Room
+        </a>
+        <a href="allot_room.php" title="Allot rooms to students">
+            <span>📝</span> Allot Room
+        </a>
+        <a href="fee_management.php" title="Manage student fees and payments">
+            <span>💰</span> Fee Management
+        </a>
+        <a href="handle_complaints.php" title="View and resolve complaints">
+            <span>📩</span> Handle Complaints
+        </a>
+        <a href="view_students.php" title="View registered students">
+            <span>📘</span> View Students
+        </a>
+        <a href="view_rooms.php" title="View available rooms">
+            <span>📋</span> View Rooms
+        </a>
+         <a href="student_login.html" title="Student Dashboard">
+            <span>👩‍🎓</span> Student Dashboard
+        </a>
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 BITM College Bellary | Developed by Rushikesh Patil
+</footer>
+
+</body>
+</html>

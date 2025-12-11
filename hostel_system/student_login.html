@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login</title>
+</head>
+<body>
+    <h2>🎓 Student Login</h2>
+    <form method="POST" action="student_login.php">
+        <label>USN:</label>
+        <input type="text" name="usn" required><br><br>
+
+        <label>Date of Birth (DDMMYYYY):</label>
+        <input type="text" name="dob" pattern="\d{8}" placeholder="DDMMYYYY" required><br><br>
+
+        <input type="submit" value="Login">
+    </form>
+</body>
+</html>
